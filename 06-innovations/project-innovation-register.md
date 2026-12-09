@@ -103,7 +103,19 @@ Do not reopen this item until all of the following are evidenced and explicitly 
 3. Before evaluating the traction evidence, the owner defines the applicable threshold and observation period so the decision is not retrofitted to favourable signals.
 4. The owner explicitly reauthorizes a bounded SVI feasibility task with scope, exclusions, data authority, acceptance criteria, stop conditions and cost ceiling.
 
-**No numeric traction threshold is invented here.** It must be set prospectively when the trigger is reviewed, using the Codex-Guidas Product Validation evidence ladder and the actual ScoutSA validation context.
+### Proposed measurable external-traction threshold (pending explicit owner ratification)
+
+Use the following simultaneous minimum as the default threshold for reopening this opportunity:
+
+1. **Three independent Vaal / Sedibeng football organisations** (for example, clubs, academies or schools) have opted into a bounded ScoutSA pilot in writing, each with a named adult representative, a defined use case and an agreed pilot session or schedule. General endorsements or informal conversations do not count.
+2. **At least five distinct adult coaches or organisers**, drawn from at least two of those organisations, have each completed at least one meaningful, pre-defined ScoutSA core workflow using data approved for that pilot. Attendance at a presentation or passive viewing does not count as workflow completion.
+3. **At least two of the participating organisations demonstrate repeat use**, completing a meaningful workflow on a second date at least 14 days after the first use and within a 60-day observation window.
+
+Record the organisation count, adult-user count, task definition, completion evidence, dates and repeat-use evidence with data minimisation. Do not use follower counts, page views, generic praise, unqualified expressions of interest or raw registration totals as substitutes for use.
+
+**No player-profile or minor-onboarding quota is imposed.** Do not collect or verify player records merely to unlock SVI. Any player/profile activity remains subject to its own approved purpose, lawful basis, consent/guardian, safeguarding, access and retention controls; record it separately and only where genuinely necessary.
+
+This is an **early traction trigger, not product-market fit, commercial validation or permission to process video**. It opens an owner review only. The owner must explicitly ratify the threshold and authorize any bounded SVI feasibility task before work begins.
 
 ### Work to consider only after activation
 
@@ -126,3 +138,16 @@ Only after a separate feasibility result, representative performance evidence, d
 ### Hold instruction
 
 **Until the activation trigger is met: do not start the SVI research specification, create an SVI implementation branch, collect footage, build or train models, add packages, change ScoutSA architecture, modify the prototype or its PRs, purchase hardware, incur cloud costs, or submit an NVIDIA application.** This entry is a deferred opportunity record only. ScoutSA Core work continues under its existing plan and authority.
+
+### Parallel-chat coordination guardrail for ScoutSA prototype stabilization (2026-12-09)
+
+Use parallel chats only for distinct work packages with explicit ownership. Before work starts, each package must name: (a) one accountable chat/agent, (b) exact allowed files, (c) source branch and full base SHA, (d) permitted actions, (e) required evidence and (f) stop conditions.
+
+- **Browser-verification owner:** owns the relevant Playwright/browser test file and its local test-runner/evidence output only. Does not modify application HTML/CSS or workflow configuration.
+- **UI/CSS owner:** owns only the specifically assigned page source file(s), and only after the browser-verification owner has reproduced and localized a real rendering defect. Does not edit tests or workflows.
+- **Independent reviewer:** read-only across the relevant source, diff, run logs and acceptance ledger. Reports findings against exact SHAs; does not edit either owner's files.
+- **Integration owner:** maintains the shared task board/ledger, resolves findings, reviews exact diffs and controls branch integration. No merge, cherry-pick or release without explicit owner authorization.
+
+No two work packages may write to the same file at the same time. No direct pushes to a shared branch while another package is active. Use separate branches for write-capable tasks, identify the common base SHA, and reconcile only after both diffs and their evidence are reviewed. If a task discovers it needs a file owned by another package, stop and request reassignment rather than editing across the boundary.
+
+For the current PR #25 investigation, the known failure is scoped: workflow run #1191 at merge commit `7b8a3741801830b8301f66a05eddc81c22655f1e` ran the 390px Tournament Manager test and reported document/body width 634px against a 390px viewport after entering the Division section. The test file is `prototype/tests/tournament-manager.browser-smoke.cjs`; the page file is `prototype/tournament-manager.html`. Keep these as separate ownership boundaries. Do not mask page overflow with a blanket `overflow-x:hidden`; identify and correct the actual overflowing element while preserving intentional table-wrapper scrolling.
