@@ -151,3 +151,22 @@ Use parallel chats only for distinct work packages with explicit ownership. Befo
 No two work packages may write to the same file at the same time. No direct pushes to a shared branch while another package is active. Use separate branches for write-capable tasks, identify the common base SHA, and reconcile only after both diffs and their evidence are reviewed. If a task discovers it needs a file owned by another package, stop and request reassignment rather than editing across the boundary.
 
 For the current PR #25 investigation, the known failure is scoped: workflow run #1191 at merge commit `7b8a3741801830b8301f66a05eddc81c22655f1e` ran the 390px Tournament Manager test and reported document/body width 634px against a 390px viewport after entering the Division section. The test file is `prototype/tests/tournament-manager.browser-smoke.cjs`; the page file is `prototype/tournament-manager.html`. Keep these as separate ownership boundaries. Do not mask page overflow with a blanket `overflow-x:hidden`; identify and correct the actual overflowing element while preserving intentional table-wrapper scrolling.
+
+
+#### Cross-stack file-overlap correction — read-only until integration baseline is agreed (2026-12-09)
+
+A read-only PR comparison identified overlapping files across two independent draft stacks:
+
+| Stack / PR | Base / dependency | Relevant changed file(s) | Consequence |
+|---|---|---|---|
+| UI-008 PR #15 | Based on `prototype/internal-demo` | `prototype/tournament-manager.html` | Adds guarded test-hook markers in the page source. |
+| UI-008 PR #17 | Stacked on PR #15 | `prototype/tests/tournament-manager.browser-smoke.cjs` | Changes the manager browser test, including section-state assertions. |
+| Prototype PR #24 | Based on `prototype/internal-demo` at `f9665deb52cfaf7a925b32164e1457e7f43eca05` | `prototype/tests/tournament-manager.browser-smoke.cjs`, `prototype/tests/workspace-data-integrity.test.js`, and the execution-control ledger | The manager test is also changed in this independent stack. |
+| Prototype PR #25 | Stacked on PR #24 head `edee8961adac89219de9eecb7c7c4052f94d9578` | `prototype/tests/tournament-manager.browser-smoke.cjs` | Extends the same test file with ID-fixture corrections and stronger horizontal-scroll checks. |
+| Prototype PR #23 | Independent docs-only branch from the same prototype baseline | Execution-control ledger only | Review/documentation lineage; no source overlap with the UI fixes. |
+
+**Immediate coordination correction:** Browser-test and UI/CSS investigators may work in parallel only as read-only diagnosis until the owner selects and records a single integration baseline and order for reconciling the two PR stacks. Do not create competing code commits in the overlapping files, cherry-pick one stack over another, or assume that merging either stack preserves the other stack's changes.
+
+The known PR #25 failure at run #1191 is an observed browser failure, not a runner outage: 129/129 headless tests passed; browser groups reported 8/8, 8/8 and 25/25; the Tournament Manager narrow-viewport test reported document/body width 634px at a 390px viewport when checking the Division section. Exact failing condition: `division section must not create page-level horizontal overflow`. Run #1191 checked merge commit `7b8a3741801830b8301f66a05eddc81c22655f1e`, containing PR #25 head `45d8e5e5d1ca8b0b3630cc21aa579b82d544e50c` and PR #24 head `edee8961adac89219de9eecb7c7c4052f94d9578`.
+
+**Safe next sequence:** (1) finish read-only diagnosis and identify which changes in each stack are required; (2) select one owner-controlled integration branch and exact base SHA; (3) apply one file owner at a time; (4) inspect the combined diff for lost hook guards, assertions or test scope; (5) execute exact-head verification only after the owner confirms the run is available and affordable. No PR merge or production/mainline integration is authorized by this coordination note.
