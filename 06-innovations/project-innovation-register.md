@@ -7,6 +7,7 @@ Ideas and directions are preserved here without confusing them with implemented 
 | ScoutSA | Tournament organiser workflow linking tournaments, teams, players, coaches, results and statistics through stable IDs | Proposed vertical slice | Build one end-to-end workflow; test corrections and permissions using synthetic data; then adult organiser usability sessions |
 | ScoutSA | Player Passport with readiness and visibility controls | Designed / research concept | Validate data ownership, consent, status definitions and access rules |
 | ScoutSA | Verified opportunity provenance and safeguarding gates | Requirements and research | Demonstrate publisher verification and abuse-case tests |
+| ScoutSA | ScoutSA Vision Intelligence (SVI): optional, separately governed assistive football-video computer-vision research; first candidate scope is player/ball detection and clip indexing, with a possible NVIDIA technology fit | **PROPOSED / DEFERRED — POST-TRACTION ONLY; no work authorized now** | Only after the core prototype is stabilized and documented external traction is demonstrated: define traction criteria in advance, obtain owner re-authorization, then assess data/safeguarding feasibility and CPU/GPU value. No current product or Version 1.0 commitment. |
 | SoulSync 3 | Deterministic policy core, immutable contracts, evidence verification and governed transitions | Implemented/tested in recorded runs, scope-specific | Re-run against current commit and supported runtimes |
 | SoulSyncMobile | Offline SMS/URL threat scanning with ALLOW / WARN / DENY | Prototype/design; build gate open in recorded state | Reproducible build, device runtime and adversarial corpus |
 | NAVIGRE | Indoor navigation and parking locator with confidence decay and scoring | Design/gate work recorded | Validate location confidence and parking discovery against real-world observations |
@@ -79,3 +80,49 @@ The portfolio will not replace Python or TypeScript wholesale. Rust is a selecti
 A possible refinement to UCI's existing threat-intelligence concept is a source-preserving, staged evidence workflow: intake/reference → validation and safe handling → normalization/enrichment → analyst assessment → peer review → publication/correction decision. Keep original source artefacts distinct from derivatives and analyst interpretation, record transformation/version and explicit skipped/unsupported/error states, and apply retention/minimisation controls. Read-only linked-data exploration and representative-subset analytics are optional future techniques only where a concrete use case and fidelity evidence justify them. Never use reduced samples as evidence for incident conclusions or discard rare/high-severity signals.
 
 Next proof: assess this workflow against the already documented UCI threat-intelligence methodology, risk register and Gate 0 service/data boundaries. No infrastructure, collection, scan service, active testing, public release, or customer activity is authorized.
+
+
+## ScoutSA deferred opportunity — Vision Intelligence and NVIDIA alignment (SCOUTSA-SVI-001; 2026-12-09)
+
+**Evidence class:** Proposed.  
+**Work state:** Deferred; no feasibility work started or authorized.  
+**Authority state:** No authorization to alter ScoutSA, collect footage, add dependencies, create an AI pipeline, spend money, apply to a programme, or change a product gate.
+
+### Purpose and product boundary
+
+Consider a future, separately governed **ScoutSA Vision Intelligence (SVI)** research layer to investigate whether assistive computer vision could help grassroots coaches and organisers index football footage and review basic player/ball observations. NVIDIA technologies such as TAO Toolkit, DeepStream and TensorRT are possible candidates for later evaluation, not selected dependencies or a reason to redesign ScoutSA.
+
+SVI is **not a current ScoutSA feature, requirement, implementation plan, funding assumption or Version 1.0 commitment**. The original ScoutSA product, its current prototype, governance decisions, implementation gates and verification work remain the priority and are outside this record's change scope.
+
+### Activation trigger — external traction first
+
+Do not reopen this item until all of the following are evidenced and explicitly accepted by the ScoutSA owner:
+
+1. The current core prototype has reached its intended stabilization and verification outcome under ScoutSA's own current project records. Recheck the live repository and current gates at that time; this register is not a substitute for them.
+2. ScoutSA has documented external traction from relevant target users or organisations. Stronger evidence includes target users completing meaningful tasks, repeat use, a credible pilot request or commitment, or an active organisational collaboration. General praise, social-media views, follower counts or expressions of interest alone do not establish traction.
+3. Before evaluating the traction evidence, the owner defines the applicable threshold and observation period so the decision is not retrofitted to favourable signals.
+4. The owner explicitly reauthorizes a bounded SVI feasibility task with scope, exclusions, data authority, acceptance criteria, stop conditions and cost ceiling.
+
+**No numeric traction threshold is invented here.** It must be set prospectively when the trigger is reviewed, using the Codex-Guidas Product Validation evidence ladder and the actual ScoutSA validation context.
+
+### Work to consider only after activation
+
+- **Data reality check:** assess the footage ScoutSA can lawfully and realistically obtain, including low resolution, single-camera capture, variable lighting, camera movement, crowding and occlusion. Do not assume broadcast-quality inputs.
+- **Data provenance and consent:** establish a video-specific ledger recording source, controller/owner, licence or permission, purpose, lawful processing basis, consent/guardian status where applicable, access, retention, withdrawal and deletion. Obtain qualified South African privacy and child-safeguarding review before any processing involving minors. Prefer properly licensed adult-only, staged or synthetic footage for initial feasibility work; do not collect or process minor footage by default.
+- **Narrow first experiment:** test only basic player and ball detection plus clip indexing/segmentation on approved footage. Treat ball detection as a difficult hypothesis, not a promised capability. Defer movement analytics, event classification and player profiling unless separate evidence justifies them.
+- **Human review:** every model-generated observation remains provisional until reviewed, corrected or rejected by an authorized human under the applicable consent and access rules. AI output must never independently change a Player Passport, eligibility, visibility, contact or opportunity decision.
+- **NVIDIA fit, not lock-in:** at activation, check current NVIDIA documentation, licensing, programme terms and technical fit for TAO Toolkit, DeepStream and TensorRT. Keep model/runtime choices replaceable and retain a credible CPU/non-NVIDIA path.
+- **Performance evidence:** compare a serious CPU baseline with an NVIDIA GPU only on representative, approved footage and a defined workload. Record task-appropriate detection metrics, false positives/false negatives, throughput, latency, processing time and cost per video hour, hardware needs and reproducibility. Do not assume GPU is better; do not purchase hardware or commit to paid compute before a measured need and funding ceiling are approved.
+- **Funding realism:** reassess NVIDIA Inception eligibility and benefits against the official rules at the time of application. Treat it as startup ecosystem and technical enablement, not a direct cash grant or guaranteed capital. Build any cash-funding plan independently.
+
+### Non-negotiable exclusions
+
+No facial recognition or biometric identification; no automated talent ranking, player-potential prediction, selection or rejection; no inferred eligibility; no automated contact or opportunity decisions; no processing or distribution of footage without the required authority and safeguards; no pay-to-be-seen mechanism. AI observation is not verified fact, AI recommendation is not human authorization, and visibility is not opportunity.
+
+### Possible Version 1.0 decision
+
+Only after a separate feasibility result, representative performance evidence, data-protection and safeguarding review, coach/user validation, operational-cost assessment and explicit owner approval may SVI be considered for the original ScoutSA product or a later Version 1.0 scope. Integration requires its own decision record and acceptance gates. A successful experiment does not guarantee inclusion; a failed or uneconomic experiment should be recorded and stopped without harming the core product.
+
+### Hold instruction
+
+**Until the activation trigger is met: do not start the SVI research specification, create an SVI implementation branch, collect footage, build or train models, add packages, change ScoutSA architecture, modify the prototype or its PRs, purchase hardware, incur cloud costs, or submit an NVIDIA application.** This entry is a deferred opportunity record only. ScoutSA Core work continues under its existing plan and authority.
