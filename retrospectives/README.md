@@ -16,3 +16,8 @@ A retrospective converts a meaningful event, release, incident, experiment or ab
 ## Template
 
 Use [retrospective-template.md](retrospective-template.md). Keep the retrospective in this repository only when the learning is cross-project or strategically reusable; project-specific operational incident records should remain in the owning project, with a link here.
+
+
+## 2026 portfolio retrospective
+
+The [2026 Portfolio Achievements Ledger — Year-to-Date Retrospective](2026-portfolio-achievements-ledger-2026-12-10.md) records cross-project achievements, exact source references, evidence limits, deferred work and the 2026-12-10 closeout. It is an as-of snapshot, not a final year-end audit.
