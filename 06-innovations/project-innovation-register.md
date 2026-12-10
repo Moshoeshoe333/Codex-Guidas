@@ -13,6 +13,7 @@ Ideas and directions are preserved here without confusing them with implemented 
 | NAVIGRE | Indoor navigation and parking locator with confidence decay and scoring | Design/gate work recorded | Validate location confidence and parking discovery against real-world observations |
 | Portfolio | Opportunity Exposure / "luck surface area" field note | External heuristic recorded; not validated or adopted as policy | Use the [Opportunity Exposure Experiment Record](../09-templates/opportunity-exposure-experiment.md) for any bounded local test; measure funnel stages separately and preserve downside, privacy and safety limits |
 | UCI | Cyber threat intelligence dashboard and structured attack analysis | Research/product concept | Define reliable sources, deduplication, attribution/confidence and analyst workflow before infrastructure |
+| ScoutSA | Funding, partnership and football ecosystem opportunity register | **PROPOSED / UNVERIFIED / NO OUTREACH** | After prototype completion and owner acceptance, verify official sources, eligibility, contact routes, safeguarding/privacy claims and specific pilot fit; see the [canonical opportunity register](../07-product-business/scoutsa-funding-partnership-opportunity-register.md) |
 
 ## Experiment template
 - Experiment ID:
