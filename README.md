@@ -19,6 +19,7 @@ We preserve reusable engineering knowledge so that each project benefits from th
 | [Project Onboarding Method](00-foundation/project-onboarding.md) | Establish a project's identity, ownership, baseline, boundaries, gates and first bounded milestone |
 | [Operating principles](00-foundation/operating-principles.md) | Portfolio-wide rules and evidence ladder |
 | [Lessons learned ledger](01-lessons-learned/ledger.md) | Cross-project lessons CG-001 onward |
+| [2026 Portfolio Achievements Ledger](retrospectives/2026-portfolio-achievements-ledger-2026-12-10.md) | Evidence-aware portfolio retrospective, year-to-date through 2026-12-10 |
 | [Evidence-first development](02-methodologies/evidence-first-development.md) | Research, decision, implementation and verification workflow |
 | [External Repository Learning Method](02-methodologies/external-repository-learning.md) | A bounded method for inspecting external repositories, extracting evidence-backed patterns and deciding project fit |
 | [External Repository Review Record](09-templates/external-repository-review.md) | Reusable source-pinned review template with project-fit and non-adoption decisions |
