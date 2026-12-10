@@ -18,6 +18,7 @@ We preserve reusable engineering knowledge so that each project benefits from th
 | [Project Operating Guide](00-foundation/project-operating-guide.md) | Practical lifecycle for applying Codex-Guidas to project research, decisions, design, implementation, verification, agent use and learning |
 | [Project Onboarding Method](00-foundation/project-onboarding.md) | Establish a project's identity, ownership, baseline, boundaries, gates and first bounded milestone |
 | [Operating principles](00-foundation/operating-principles.md) | Portfolio-wide rules and evidence ladder |
+| [AI Engineering Learning and Application Map](docs/learning/ai-engineering-learning-map.md) | Selective AI learning route, portfolio relevance and evidence boundaries |
 | [Lessons learned ledger](01-lessons-learned/ledger.md) | Cross-project lessons CG-001 onward |
 | [Evidence-first development](02-methodologies/evidence-first-development.md) | Research, decision, implementation and verification workflow |
 | [External Repository Learning Method](02-methodologies/external-repository-learning.md) | A bounded method for inspecting external repositories, extracting evidence-backed patterns and deciding project fit |
