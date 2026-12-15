@@ -93,6 +93,23 @@ Do not promote a lead to a higher state because its website looks professional, 
 - **Due-diligence questions:** Check listing dates, stale or closed programmes, original provider links, eligibility and any fees or commercial relationships.
 - **Status:** USER-SUPPLIED / NOT VERIFIED / NOT CONTACTED.
 
+### SCO-LEAD-018 — Y Combinator (YC), Spring 2027 and future batches
+
+- **Category:** International technology-startup accelerator and venture investment; not a grant.
+- **Geographic focus:** Global application process; the Spring 2027 batch is in person in San Francisco, USA.
+- **Official sources checked on:** 2026-12-15.
+- **Official application source:** [Y Combinator — Apply](https://www.ycombinator.com/apply).
+- **Official programme source:** [Y Combinator — FAQ](https://www.ycombinator.com/faq).
+- **Official investment terms:** [Y Combinator — Standard Deal](https://www.ycombinator.com/deal/).
+- **Current cycle snapshot:** Spring 2027 application deadline listed as 2027-02-15 at 8:00 p.m. Pacific Time; the batch is scheduled for March–June 2027 in San Francisco. YC states that applications are reviewed on a rolling basis. Recheck the application page before any decision or submission because dates and batch details can change.
+- **Published investment structure checked:** US$500,000 in total: US$125,000 for 7% equity through a post-money SAFE, plus US$375,000 through an uncapped MFN SAFE. YC also describes pro-rata rights for later financing rounds. This is an equity/SAFE investment, not a grant or fee-free cash award without dilution. Read the full current agreement and obtain independent legal/financial review before accepting any offer.
+- **Participation constraint:** YC says the batch is in person in San Francisco and expects accepted founders to work full-time on the company during the batch and afterwards. YC's FAQ says solo founders may apply, while noting that founding alone is difficult and that a co-founder can help. YC states that it accepts applications from startups anywhere in the world; incorporation and immigration details should be checked with YC if accepted rather than assumed.
+- **Possible ScoutSA fit — DERIVED, NOT VERIFIED:** ScoutSA could be considered as a technology-enabled football opportunity and operations platform if it can show a sharply defined customer, a repeatable problem, a compelling initial product, credible market scale and a plausible revenue model. Its youth-safeguarding and trust boundaries are product requirements, not marketing claims. YC fit or acceptance is not established by this entry.
+- **Current ScoutSA readiness position:** Future-pipeline candidate only. The internal prototype must first be completed and stabilized, applicable review requirements closed, and explicit project-owner acceptance recorded. Only then may the owner decide whether to pursue user evidence, funding readiness and an application. This entry does not waive the existing prototype hold.
+- **Due-diligence questions before application:** Who is the paying customer and what urgent workflow do they pay to solve? What repeat-use or willingness-to-pay evidence exists? What is the defensible initial market and expansion path? What is the actual state of the working product? Who will be full-time founder(s), and can they participate in San Francisco? What legal entity, ownership/cap table, IP ownership, SAFE and tax/immigration considerations apply? Are safeguarding, privacy and data-governance claims supported by specific evidence?
+- **Decision rule:** Apply only if the project owner chooses one company for the batch, the product and founder story are accurate, the required readiness evidence exists, and the full-time participation and financing terms are acceptable. Do not submit several portfolio projects as separate applications for the same batch without a deliberate, owner-approved strategy; YC asks applicants to submit one application per batch.
+- **Status:** OFFICIAL CYCLE / PROGRAMME / DEAL SOURCES CHECKED 2026-12-15; SCOUTSA FIT DERIVED; ELIGIBILITY NOT DETERMINED; NOT APPLIED; NOT CONTACTED; NO APPLICATION OR FINANCIAL COMMITMENT AUTHORIZED.
+
 ## 3. Vaal, Sedibeng and Gauteng clubs, academies and development pathways
 
 ### SCO-LEAD-007 — Sedibeng / Sebokeng / Vaal regional club ecosystem
@@ -252,7 +269,9 @@ Use one row per organisation or independently actionable programme. Add a separa
 | Decision / next action | Hold, research, request owner approval, contact, pursue, decline or archive; include decision date |
 | Notes and constraints | Fees, consent, safeguarding, privacy, licensing, data-sharing and unresolved claims |
 
-**Initial tracker state for every lead in this register:** User-supplied; not independently verified; not contacted; last checked = not yet checked; next action = hold pending prototype acceptance and later owner authorization.
+**Initial tracker state for SCO-LEAD-001–017:** User-supplied; not independently verified; not contacted; last checked = not yet checked; next action = hold pending prototype acceptance and later owner authorization.
+
+**Exception — SCO-LEAD-018 (Y Combinator):** Official YC application, FAQ and deal pages were checked on 2026-12-15 for the listed Spring 2027 cycle, participation constraints and published investment structure. This verifies only the cited programme facts as of that date. It does not verify ScoutSA's eligibility, YC fit, readiness, founder availability, legal structure, market demand or likelihood of acceptance. No application, contact or financial commitment is authorized.
 
 ## 7. Sequencing and candidate post-freeze research order
 
@@ -282,5 +301,7 @@ For any later controlled demonstration, use only the exact prototype scope accep
 | Date | Change | Evidence / authority |
 |---|---|---|
 | 2026-12-10 | Initial consolidation of funding, academy, club, tournament, scouting and pathway leads supplied by the project owner. Duplicate Sporting Chance Fund and Stars of Africa entries consolidated. Contact/fit tracker and post-freeze hold recorded. | User-supplied research inputs; not independently verified; no outreach authorized. |
+
+| 2026-12-15 | Added SCO-LEAD-018 for Y Combinator as a future accelerator / venture-investment lead. Official application, FAQ and deal terms source-checked; ScoutSA fit remains a derived hypothesis; no application or contact authorized. | Official YC pages checked 2026-12-15; product fit and readiness not independently verified. |
 
 **Next review trigger:** ScoutSA's internal prototype completion and formal acceptance sequence. At that point, re-open this register for source verification and fit assessment; do not treat the trigger itself as automatic approval to contact any organisation.
